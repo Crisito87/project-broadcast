@@ -2,15 +2,17 @@
 
 ## Project Broadcast
 
-**Cris — Project Lead and Localization Director.** Led the project, made editorial decisions, reviewed readability, authorized the correction to the original Japanese report, completed human acceptance and approved publication.
+**Cris — Project Lead & Localization Director**
+
+Project direction, editorial decisions and readability review.
 
 ## AI assistance
 
-- **Íris (ChatGPT / OpenAI)** — project planning, localization strategy and QA coordination.
-- **Claude (Anthropic)** — Japanese-to-English translation and review, reverse engineering, text extraction and insertion, executable and graphics work, build tools, gameplay checks and runtime coverage.
-- **OpenAI Codex** — independent financial and graphical audits, acceptance checks, subscriber and report display engineering, regression tests, recorded gameplay, documentation and release preparation.
+- **Íris (ChatGPT / OpenAI) — Project Planning, Localization Strategy & QA Coordination**
+- **Claude (Anthropic)** — Japanese-to-English translation and review, reverse engineering, text extraction and insertion, programming, graphical localization, build tools and emulator testing.
+- **OpenAI Codex** — independent financial and visual reviews, subscriber and annual report corrections, automated testing, gameplay recording, documentation and release preparation.
 
-The work used AI extensively, including separate reviews against Japanese source text. Human acceptance was a separate step. No independent human Japanese-language review is claimed. OpenAI and Anthropic do not endorse the project.
+The project used extensive AI assistance under human direction. Separate AI-assisted reviews compared the translation with the Japanese source. Human playtesting and final release acceptance were completed. Independent human Japanese-language review remains outstanding. OpenAI and Anthropic do not sponsor or endorse the project.
 
 ## Original game
 

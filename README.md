@@ -1,17 +1,16 @@
-# Project Broadcast
-*SatelliTV* (サテライティービー) · PlayStation · Japan, 1998
+# Project Broadcast — SatelliTV
 
-[**Download English 1.0**](https://github.com/Crisito87/project-broadcast/releases/download/v1.0/Project_Broadcast_English_1.0.zip) · [Report a bug](https://github.com/Crisito87/project-broadcast/issues) · [Install](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md)
+*SatelliTV* (サテライティービー) · PlayStation · Japan · 1998
 
-Your first channel is about to go live. Do you spend big on a director, put the money into promotion or keep enough in reserve to pay next month’s bills?
+*SatelliTV* is a management simulation from Nippon Ichi Software. Players run a satellite television company, hire directors, buy programs and promote channels. Each subscriber can sign up for several channels, so the game tracks the size of the audience and the number of channel subscriptions separately.
 
-In *SatelliTV*, you run a Japanese satellite television company. Choose a secretary, fill your channels with programs and follow the audience figures. A subscriber can sign up to more than one channel, so a growing channel lineup and a growing subscriber base tell different stories.
+Project Broadcast English 1.0 is a free English translation for the Japanese PlayStation disc **SLPS-01203**.
 
-Project Broadcast is a free, unofficial English fan translation. You’ll need **your own copy of the Japanese PlayStation disc, SLPS-01203**. The download contains a BPS patch and documentation.
+[**Download English 1.0**](https://github.com/Crisito87/project-broadcast/releases/download/v1.0/Project_Broadcast_English_1.0.zip) · [Installation guide](INSTALL.md) · [FAQ](FAQ.md) · [Known issues](KNOWN_ISSUES.md) · [Report a bug](https://github.com/Crisito87/project-broadcast/issues)
 
 ## Screenshots
 
-These images come from the approved English game, captured at its native resolution.
+English 1.0 · Native resolution, 320 × 240.
 
 <table>
 <tr>
@@ -34,49 +33,79 @@ These images come from the approved English game, captured at its native resolut
 
 ## Gameplay video
 
-The English gameplay demonstration follows Tetsuya through the first year, the annual accounts and a Memory Card reload. It uses a continuous emulator session with scripted controller inputs and original game audio. No save-state jumps or forced events appear in the recording.
+[Watch the English 1.0 gameplay video](https://youtu.be/9kcqrn7eNYI) · The recording follows Tetsuya through the first year, annual accounts and a Memory Card reload. It uses one continuous PCSX-ReARMed session with scripted controller inputs and original game audio. There are no save-state jumps or forced events.
 
-## Status at a glance
+## Translation features and coverage
+
+### Status at a glance
 
 | Area | English 1.0 |
+| --- | --- |
+| Text and interface | All four secretaries, tutorial, office advice, phone calls, events, program choices, 300 director names and their comments |
+| Graphics | Illustrated prologue, profiles, menus, program grids, instructions, 165 event headlines, finances, annual reports and Memory Card screens |
+| Original presentation | Original opening movie, audio and video files preserved. Japanese branding, channel idents and selected background lettering retained. |
+| Gameplay information | Alphabetical director sorting, exact yen amounts, two corrected milestone tips and a corrected monthly report |
+| Verification | All 1,716 text entries checked across 1,731 references in the game |
+| Testing | Human playtesting and acceptance completed. PCSX-ReARMed play and save exchange verified. Physical hardware, RetroAchievements and some event routes remain unverified. |
+
+### Subscriber reports
+
+The original Japanese monthly report displayed the two changes in reverse order. English 1.0 pairs **Subs** with the change in subscribers and **Ch Subs** with the change in channel subscriptions. The simulation, financial calculations, progression and save format are unchanged.
+
+The annual report already showed the correct figures. Darker blue numbers make the totals and detailed accounts easier to read against the pale paper background.
+
+[Report examples and translation changes](CHANGELOG.md) · [How to read the figures](FAQ.md)
+
+## Installation requirements
+
+Use the original Japanese PlayStation edition of *SatelliTV* (**SLPS-01203**, NTSC-J, no revision suffix). The supported disc has one raw **MODE2/2352** track, 43,766 sectors, in a 102,937,632-byte BIN with a matching CUE. Use the Japanese BIN hash below to identify the supported pressing.
+
+1. Back up the game and Memory Card. Download `Project_Broadcast_English_1.0.zip` under **Assets**, verify its SHA-256 and extract it. GitHub’s automatic source archives omit the patch.
+2. Use a BPS patcher such as Floating IPS to apply `Project_Broadcast_English_1.0.bps` once to the verified Japanese BIN. Save the result as a new file.
+3. Verify the English BIN. Update the filename in a copy of the CUE and open that copy in a compatible PlayStation emulator.
+
+[Complete installation guide and sample CUE](INSTALL.md)
+
+### Verification hashes
+
+| File | SHA-256 |
 |---|---|
-| Text | All four secretaries, tutorial, office advice, phone calls, event dialogue, program labels and 300 director names and comments |
-| Graphics | Prologue, profiles, menus, program grids, instructions, event headlines, finances, annual reports and Memory Card screens |
-| Original presentation | Opening movie, music, sound and video files preserved. Japanese branding, channel idents and selected artwork remain by design. |
-| Gameplay information | Precise yen prices, corrected milestone advice and the original game’s monthly subscriber display error fixed. [Details](CHANGELOG.md) |
-| Verification | All 1,716 catalog records verified across 1,731 installed references. Emulator tests included normal controller play and separate assisted scenarios. [Release notes](RELEASE_NOTES.md) |
-| Compatibility | PCSX-ReARMed, including save exchange with the Japanese game. [Other setups and limits](KNOWN_ISSUES.md) |
-| Human acceptance | Cris reviewed the game and approved the exact release image. Physical hardware and every possible route remain unverified. |
+| Release ZIP | `28976ff52f6dee817ed120256c8e99a7fb86043a7865e0177e9340600c04a0cf` |
+| BPS patch | `ec57d006c386b63f8291500b7da54ca6bcdce5e244543996dc93ff94280e16d3` |
+| Japanese BIN · SLPS-01203 | `f95d8719f87054ea6f55f6bcf21ac5e85383391050e0013bfe30f6cdce43d461` |
+| English 1.0 BIN | `481d9553621900e49b7c18ff8054718eae373da96139138fbc0813259288e5d6` |
 
-## Download
+## Compatibility and testing
 
-**[Project_Broadcast_English_1.0.zip](https://github.com/Crisito87/project-broadcast/releases/download/v1.0/Project_Broadcast_English_1.0.zip)** · [Release page and ZIP checksum](https://github.com/Crisito87/project-broadcast/releases/tag/v1.0)
+PCSX-ReARMed testing covered a cold boot, the first year of play, annual reports, saving, loading and exchanging Memory Card saves with the Japanese game. Separate assisted checks covered events and unusual values. Human playtesting and final release acceptance were completed.
 
-Choose the named ZIP under **Assets**. GitHub’s automatic source archives omit the patch.
+[Verification and release notes](RELEASE_NOTES.md)
 
-## Installation and verification
+## Known limitations
 
-1. Verify a clean Japanese BIN against the table below.
-2. Apply the BPS patch to the BIN once, saving to a new file. Verify the new BIN.
-3. Point a copy of your CUE at the English BIN and open the new CUE. [Step-by-step guide](INSTALL.md)
+DuckStation testing covered an earlier build. English 1.0 remains unverified on DuckStation, physical PlayStation hardware, real Memory Cards, CRT displays and RetroAchievements. The opening movie may start slightly later. Some director name readings remain uncertain. Testing did not cover every event through ordinary play or every Memory Card error in the emulator.
 
-| Raw BIN | SHA-256 |
-|---|---|
-| Japan · SLPS-01203 | `f95d8719f87054ea6f55f6bcf21ac5e85383391050e0013bfe30f6cdce43d461` |
-| English 1.0 | `481d9553621900e49b7c18ff8054718eae373da96139138fbc0813259288e5d6` |
+[Compatibility and known issues](KNOWN_ISSUES.md)
 
-## AI assistance
+## Credits and AI assistance
 
-Cris directed the work and made the final editorial decisions. The project used AI extensively. **Íris (ChatGPT / OpenAI)** supported project planning, localization strategy and QA coordination. **Claude (Anthropic)** assisted with Japanese-to-English translation, reverse engineering, programming, graphical lettering and testing. **OpenAI Codex** contributed financial and visual audits, report corrections, emulator checks, gameplay capture and release preparation.
+- **Cris — Project Lead & Localization Director**
+- **Íris (ChatGPT / OpenAI) — Project Planning, Localization Strategy & QA Coordination**
 
-The translation received separate AI-assisted reviews. There has been no independent human Japanese-language review.
+### AI assistance
 
-## Credits and licence
+Project Broadcast used extensive AI assistance under human direction. Claude (Anthropic) contributed to translation, reverse engineering, programming, graphical localization and testing. OpenAI Codex contributed financial and visual reviews, report corrections, automated tests, gameplay capture and release preparation.
 
-[Contributors](CREDITS.md) · [Rights and licensing](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+Separate AI-assisted reviews compared the translation with the original Japanese. The translation has not undergone independent human Japanese-language review.
 
-## Bug reports
+[Full credits](CREDITS.md) · [Licenses](LICENSES.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-Open [GitHub Issues](https://github.com/Crisito87/project-broadcast/issues), choose **New issue** and use **Bug report**. Include the English BIN hash, system, secretary, in-game date and steps to reproduce the issue. A screenshot helps. Please keep disc images, BIOS files, saves and personal information out of reports.
+## Bug reporting and official links
 
-*Project Broadcast is an unofficial, non-commercial fan project. It is independent of Nippon Ichi Software, On DiMand, Sony and the game’s other rights holders. No endorsement is implied.*
+[Report a bug](https://github.com/Crisito87/project-broadcast/issues) · [English 1.0 release](https://github.com/Crisito87/project-broadcast/releases/tag/v1.0) · [All releases](https://github.com/Crisito87/project-broadcast/releases)
+
+Use the **Bug report** template. Include the patch version, Japanese and English BIN hashes, setup, secretary, in-game date and steps to reproduce the issue. A screenshot helps. Keep game images, BIOS files, saves and personal information private.
+
+## Rights and distribution
+
+Project Broadcast is an unofficial, non-commercial fan translation. The free ZIP contains one BPS patch and documentation. Players must supply their own compatible game. *SatelliTV* and its assets belong to their respective rights holders. Nippon Ichi Software, On DiMand, Sony and the AI providers do not sponsor or endorse this project.

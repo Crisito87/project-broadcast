@@ -11,9 +11,9 @@ First public English release of Project Broadcast for *SatelliTV* on PlayStation
 
 ### Monthly Subscribers report
 
-The Japanese game displayed each total beside the other row’s change. A loss of 402 subscribers and a gain of 144 channel subscriptions could appear as **+144 Subs** and **−402 Ch Subs**. With Cris’s authorization, English 1.0 corrects which history the display reads for each row. The same month now shows **−402 Subs** and **+144 Ch Subs**. The annual report already used the correct histories.
+The Japanese game displayed each total beside the other row’s change. A loss of 402 subscribers and a gain of 144 channel subscriptions could appear as **+144 Subs** and **−402 Ch Subs**. English 1.0 matches each change to its corresponding total. The same month now shows **−402 Subs** and **+144 Ch Subs**. The annual report already used the correct histories.
 
-The underlying subscriber calculations, finances, progression and save format are unchanged.
+The underlying simulation, subscriber counts, financial calculations, progression and save format are unchanged.
 
 ### Annual accounts
 
